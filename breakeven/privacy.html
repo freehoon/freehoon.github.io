@@ -1,52 +1,105 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>손익 계산기 개인정보처리방침</title>
+<title>손익 계산기 개인정보 처리방침</title>
 <style>
-  :root { --bg:#FFFFFF; --text:#191F28; --muted:#5B6472; --accent:#1D4ED8; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#111418; --text:#E8EAED; --muted:#A3ABB7; --accent:#7AA2FF; } }
-  body { margin:0; background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height:1.7; }
-  main { max-width: 720px; margin: 0 auto; padding: 40px 16px; }
-  h1 { font-size: 24px; margin: 0 0 4px; }
-  h2 { font-size: 18px; margin: 28px 0 8px; }
-  .date { color:var(--muted); margin:0 0 24px; font-size:14px; }
-  a { color:var(--accent); }
+  body { margin: 0; background: #F2F4F7; color: #191F28; font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 26px; line-height: 1.35; margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; }
+  p, ul { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  .date { color: #5B6472; }
+  .summary { background: #fff; border-radius: 14px; padding: 14px 20px; margin: 24px 0; }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: #fff; margin: 12px 0; }
+  th, td { border: 1px solid #D5DAE1; padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #E8EDF5; white-space: nowrap; }
+  a { color: #1D4ED8; }
 </style>
 </head>
 <body>
 <main>
-  <h1>손익 계산기 개인정보처리방침</h1>
-  <p class="date">시행일: [출시일, 예: 2027-01-15]</p>
+<h1>손익 계산기 개인정보 처리방침</h1>
+<p class="date">시행일: 2026년 12월 24일</p>
 
-  <p>손익 계산기(이하 "앱")는 개인 개발자 freehoon(이하 "개발자")이 제공합니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
+<p>hoonit(이하 "개발자")은 모바일 앱 "손익 계산기"(이하 "앱")를 이용하는 분의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 처리방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
 
-  <h2>1. 수집하는 개인정보</h2>
-  <p>앱은 회원가입이나 로그인 기능이 없으며, 개발자는 이름·연락처·계좌 정보 등 사용자를 식별할 수 있는 개인정보를 수집하지 않습니다.</p>
+<div class="summary">
+<ul>
+  <li>회원 가입과 로그인이 없고, 이름이나 연락처를 묻지 않습니다.</li>
+  <li>입력한 단가, 수량, 요율은 이용자의 기기에 저장되며 개발자에게 전송되지 않습니다.</li>
+  <li>앱에 광고가 있어, 광고를 제공하는 Google이 광고 ID 등의 정보를 자동으로 수집합니다.</li>
+</ul>
+</div>
 
-  <h2>2. 기기에 저장되는 정보</h2>
-  <p>사용자가 입력한 단가, 수량, 수수료율, 거래세율은 계산과 다음 실행 시 편의를 위해 사용자의 기기 안에만 저장됩니다. 이 정보는 개발자의 서버나 외부로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+<h2>1. 개발자가 수집하는 개인정보</h2>
+<p>개발자는 앱을 통해 개인정보를 직접 수집하거나 보관하지 않습니다. 개발자가 운영하는 서버도 없습니다.</p>
+<p>이용자가 이메일로 문의하면 답변을 위해 이메일 주소와 문의 내용을 받습니다. 이 정보는 답변에만 쓰고, 문의 처리가 끝난 날부터 1년 안에 삭제합니다.</p>
 
-  <h2>3. 광고</h2>
-  <p>앱은 Google AdMob을 통해 광고를 표시합니다. Google은 광고 제공과 성과 측정을 위해 광고 식별자(Android 광고 ID, iOS IDFA), 기기 정보, 대략적인 위치 등의 정보를 수집·이용할 수 있습니다. 이 정보는 Google의 개인정보처리방침에 따라 처리됩니다.</p>
-  <ul>
-    <li><a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></li>
-    <li><a href="https://policies.google.com/technologies/ads">Google의 광고 정보 이용 방식</a></li>
-  </ul>
-  <p>iOS에서는 앱 추적 투명성(ATT) 요청을 통해 추적 허용 여부를 선택할 수 있습니다. Android에서는 기기 설정의 광고 메뉴에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
+<h2>2. 기기에 저장되는 정보</h2>
+<p>앱을 다시 켰을 때 이어서 쓸 수 있도록 아래 값을 이용자의 기기에 저장합니다.</p>
+<ul>
+  <li>매수 단가, 매수 수량, 매도 단가, 매도 수량</li>
+  <li>수수료율, 거래세율</li>
+</ul>
+<p>개발자는 이 값을 볼 수 없습니다. 기기의 백업 기능을 켜 두었다면 이 값이 이용자 본인의 Google 계정 등에 백업될 수 있습니다. 백업은 기기 설정에서 끌 수 있습니다.</p>
 
-  <h2>4. 아동의 개인정보</h2>
-  <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+<h2>3. 광고를 위해 Google이 수집하는 정보</h2>
+<p>앱은 Google의 광고 서비스인 AdMob으로 배너 광고를 보여 줍니다. 이 과정에서 AdMob이 아래 정보를 기기에서 자동으로 수집해 Google로 전송합니다.</p>
+<div class="scroll">
+<table>
+  <tr><th>받는 곳</th><td>Google LLC(미국) 및 그 계열사</td></tr>
+  <tr><th>수집 항목</th><td>IP 주소(대략적인 위치를 추정하는 데 쓰일 수 있음), 광고 ID와 앱 세트 ID 등 기기 식별자, 앱 실행과 화면을 누른 기록 등 이용 정보, 오류와 성능 등 진단 정보</td></tr>
+  <tr><th>이용 목적</th><td>광고 제공(맞춤 광고 포함), 광고 성과 분석, 부정 클릭 방지</td></tr>
+  <tr><th>수집 시기와 방법</th><td>앱을 실행해 광고를 요청하거나 보여 줄 때 인터넷으로 자동 전송(암호화됨)</td></tr>
+  <tr><th>처리 국가</th><td>미국 등 Google이 서버를 운영하는 국가</td></tr>
+  <tr><th>보유 기간</th><td>Google의 개인정보처리방침에 따름</td></tr>
+</table>
+</div>
+<p>앱에 입력한 단가, 수량, 요율은 광고를 위해 Google에 보내지 않습니다.</p>
+<p>자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 파트너의 사이트나 앱에서 수집한 정보를 사용하는 방법</a>에서 볼 수 있습니다.</p>
 
-  <h2>5. 투자 관련 안내</h2>
-  <p>앱의 계산 결과는 입력한 요율을 기준으로 한 참고용 추정치이며, 실제 증권사 정산 금액과 차이가 있을 수 있습니다. 앱은 투자 권유를 하지 않습니다.</p>
+<h2>4. 광고 정보 수집을 거부하는 방법</h2>
+<ul>
+  <li><strong>맞춤 광고 끄기:</strong> 안드로이드 기기의 설정에서 "광고"를 검색해 광고 ID를 삭제하거나 재설정할 수 있습니다. 메뉴 이름은 기기마다 다를 수 있습니다. 광고 ID를 삭제해도 광고는 나오지만 맞춤 광고가 줄어듭니다.</li>
+  <li><strong>인터넷 없이 쓰기:</strong> 인터넷을 끄면 광고를 받지 않습니다. 계산 기능은 인터넷 없이도 모두 쓸 수 있습니다.</li>
+</ul>
 
-  <h2>6. 방침의 변경</h2>
-  <p>이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다.</p>
+<h2>5. 제3자 제공</h2>
+<p>개발자는 3번에 적은 광고 제공의 경우를 빼고는 이용자의 정보를 다른 곳에 제공하거나 판매하지 않습니다. 법령에 따른 요구가 있는 경우는 예외입니다.</p>
 
-  <h2>7. 문의</h2>
-  <p>개인정보 관련 문의: <a href="mailto:[문의 이메일]">[문의 이메일]</a></p>
+<h2>6. 정보를 삭제하는 방법</h2>
+<ul>
+  <li><strong>기기에 저장된 값:</strong> 앱을 삭제하거나, 기기 설정에서 앱의 데이터를 지우면 삭제됩니다. 기기 백업에 남은 값은 백업 설정에서 지울 수 있습니다.</li>
+  <li><strong>문의 이메일:</strong> 개발자에게 보낸 이메일을 지워 달라고 하면, 개발자는 메일함에서 지체 없이 문의 메일을 삭제합니다.</li>
+  <li><strong>Google이 수집한 정보:</strong> Google의 정책에 따라 처리되며, Google 계정의 개인정보 보호 설정에서 관리할 수 있습니다.</li>
+</ul>
+
+<h2>7. 이용자의 권리</h2>
+<p>이용자는 자신의 개인정보를 열람, 정정, 삭제하거나 처리를 멈추도록 요구할 수 있습니다. 아래 연락처로 요청하면 지체 없이 처리합니다. 다만 개발자는 앱 이용자를 알아볼 수 있는 정보를 가지고 있지 않으므로, 처리할 수 있는 것은 문의 이메일로 받은 정보입니다.</p>
+
+<h2>8. 정보를 보호하기 위한 조치</h2>
+<p>개발자는 정보를 필요 이상으로 모으지 않는 것을 원칙으로 합니다. 입력한 값은 다른 앱이 접근할 수 없는 앱 전용 공간에 저장되고, 광고를 위한 통신은 암호화됩니다.</p>
+
+<h2>9. 아동의 개인정보</h2>
+<p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+<h2>10. 개인정보 보호책임자와 문의</h2>
+<ul>
+  <li>개인정보 보호책임자: hoonit 운영자</li>
+  <li>이메일: <a href="mailto:freehoon232@gmail.com">freehoon232@gmail.com</a></li>
+</ul>
+<p>개인정보 침해에 대한 신고나 상담은 아래 기관에도 할 수 있습니다.</p>
+<ul>
+  <li>개인정보침해신고센터: 국번 없이 118, <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a></li>
+  <li>개인정보 분쟁조정위원회: 1833-6972, <a href="https://www.kopico.go.kr">www.kopico.go.kr</a></li>
+</ul>
+
+<h2>11. 처리방침의 변경</h2>
+<p>내용이 바뀌면 시행하기 7일 전부터 이 페이지에 알립니다. 이용자에게 불리하거나 중요한 변경은 30일 전부터 알립니다.</p>
 </main>
 </body>
 </html>
